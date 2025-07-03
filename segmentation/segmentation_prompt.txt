@@ -12,17 +12,25 @@ Your task is to segment this transcript into a structured hierarchy of comedic m
 Audience reactions (such as cheers, interruptions) may be included if they are part of the delivery but should not be labeled as standalone jokes.
 
 **Your output must clearly label each level in the following format:**
-
-[CHUNK: Topic Name]  
-  [BIT: Subtopic or angle]  
-    [JOKE]  
-      [SETUP] ...  
-      [PUNCHLINE] ...  
-    [JOKE]  
-      [SETUP] ...  
-      [PUNCHLINE] ...  
-  [BIT: Another angle]  
-    ...
+[
+  {
+    "chunk": "Chunk topic name",
+    "bits": [
+      {
+        "bit": "Bit subtopic or angle",
+        "jokes": [
+          {
+            "setup": "text of the setup",
+            "punchline": "text of the punchline"
+          },
+          ...
+        ]
+      },
+      ...
+    ]
+  },
+  ...
+]
 
 **Guidelines:**
 - If a joke includes multiple laugh lines but still shares the same setup, keep them in the same JOKE.
