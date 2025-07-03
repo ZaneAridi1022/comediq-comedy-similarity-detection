@@ -1,0 +1,34 @@
+You are given a continuous transcript of a stand-up comedy performance.
+
+Your task is to segment this transcript into a structured hierarchy of comedic material with four levels:
+
+1. CHUNK – A group of related bits centered around a broader topic (such as “relationships,” “race,” “family,” “technology”).
+2. BIT – A smaller unit within a chunk, consisting of one or more related jokes, often built on a shared premise, image, or story.
+3. JOKE – A self-contained comedic moment. Each joke should be a complete unit with a setup and a punchline.
+4. SETUP and PUNCHLINE – Inside each joke, identify:
+   - [SETUP]: The part of the joke that provides context, narrative, or expectation.
+   - [PUNCHLINE]: The part meant to subvert expectations and evoke laughter.
+
+Audience reactions (such as cheers, interruptions) may be included if they are part of the delivery but should not be labeled as standalone jokes.
+
+**Your output must clearly label each level in the following format:**
+
+[CHUNK: Topic Name]  
+  [BIT: Subtopic or angle]  
+    [JOKE]  
+      [SETUP] ...  
+      [PUNCHLINE] ...  
+    [JOKE]  
+      [SETUP] ...  
+      [PUNCHLINE] ...  
+  [BIT: Another angle]  
+    ...
+
+**Guidelines:**
+- If a joke includes multiple laugh lines but still shares the same setup, keep them in the same JOKE.
+- Use your best judgment to determine where a setup ends and a punchline begins. Focus on comedic rhythm and structure.
+- Do not split up punchlines. If multiple punchlines follow a single setup, you can group them.
+- When unsure, prefer fewer, more complete jokes over overly granular splitting.
+- Return only the labeled output, no additional explanation.
+
+Here is the transcript:  
