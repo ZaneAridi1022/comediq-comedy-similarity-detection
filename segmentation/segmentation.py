@@ -10,7 +10,7 @@ dotenv.load_dotenv()
 GOOGLE_API_KEY = os.environ.get('GOOGLE_API_KEY')
 
 
-def call_gemini_segmentation(input_text: str, prompt_filename: str = "segmentation_prompt.txt") -> dict:
+def call_gemini_segmentation(input_text: str, prompt_filename: str = "segmentation_prompt.txt") -> List[Dict]:
     # read prompt
     current_dir = os.path.dirname(os.path.abspath(__file__))
     prompt_path = os.path.join(current_dir, prompt_filename)
@@ -40,7 +40,7 @@ def call_gemini_segmentation(input_text: str, prompt_filename: str = "segmentati
         raise ValueError("Reply is not a valid JSON format\n" + raw_text) from e
 
 
-def save_dict_to_json(data: dict, filename: str) -> None:
+def save_dict_to_json(data: list, filename: str) -> None:
     file_path = f"results/{filename}.json"
     with open(file_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
