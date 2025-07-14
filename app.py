@@ -13,6 +13,6 @@ def text_to_db(text, comedian=""):
 
 if __name__ == "__main__":
     filename = "show3"
-    test_input = transcribe_audio(filename, device="cuda")
+    test_input = transcribe_audio(filename, device="cpu")
     output = call_gemini_segmentation(test_input)
     save_dict_to_json(output, filename)
