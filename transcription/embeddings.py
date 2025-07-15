@@ -1,14 +1,14 @@
-import transformers
-import pinecone
-import torch
+# import transformers
+# import pinecone
+# import torch
 import whisperx
-import ffmpeg
+# import ffmpeg
 import sys
-import pydub
-import librosa
-import pandas
+# import pydub
+# import librosa
+# import pandas
 import re
-import nltk
+# import nltk
 import os
 import numpy as np
 from typing import Optional

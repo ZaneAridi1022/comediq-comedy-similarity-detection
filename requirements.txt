@@ -1,0 +1,10 @@
+flask
+pinecone
+dotenv
+torch
+whisperx
+ffmpeg-python
+nltk
+numpy
+resemblyzer
+google-generativeai 

@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Git
+.git/
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Editor/IDE
+.vscode/
+.idea/
+.promptx/
+
+# Data/output (ignore results, transcripts, but keep audio)
+
+
+# Archives and logs
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.log
+*.bak
+*.swp
+*.tmp
+
+# Do NOT ignore .env or audio files
+!.env
+!transcription/audio/ 
