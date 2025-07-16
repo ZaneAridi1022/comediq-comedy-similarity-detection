@@ -24,6 +24,7 @@ Thumbs.db
 .vscode/
 .idea/
 .promptx/
+test/
 
 # Data/output (ignore results, transcripts, but keep audio)
 

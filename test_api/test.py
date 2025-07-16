@@ -1,12 +1,12 @@
 import requests
 import json
 
-# 1. 测试音频转录接口
-AUDIO_PATH = "transcription/audio/show3.wav"  # 替换为实际音频文件路径
+# 1. test audio transcription
+AUDIO_PATH = "transcription/audio/show3.wav"
 PROCESS_AUDIO_URL = "http://localhost:5000/process_audio/"
 TEXT_TO_DB_URL = "http://localhost:5000/text_to_db/"
 
-# 上传音频并获取分段结果
+# upload audio
 with open(AUDIO_PATH, "rb") as f:
     files = {"file": f}
     print(f"Uploading audio: {AUDIO_PATH}")
@@ -16,14 +16,14 @@ with open(AUDIO_PATH, "rb") as f:
     resp.raise_for_status()
     segmentation = resp.json().get("segmentation")
 
-# 2. 只上传前两个分段到数据库
+# 2. upload to db
 if segmentation:
     first_two = segmentation[:2]
     payload = {
         "segmentation": first_two,
         "comedian": "test_comedian"
     }
-    print("\nUploading first two segmentation results to DB...")
+    print("\nUploading to DB...")
     resp2 = requests.post(TEXT_TO_DB_URL, json=payload)
     print("/text_to_db/ response:", resp2.status_code)
     print(resp2.text)
