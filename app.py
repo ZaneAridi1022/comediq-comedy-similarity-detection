@@ -59,10 +59,10 @@ def api_text_to_db():
 
 
 if __name__ == "__main__":
-    filename = "show3"
-    test_input = transcribe_audio(filename, device="cpu")
-    output = call_gemini_segmentation(test_input)
-    print(output[:2])
-    save_dict_to_json(output, filename)
+    # filename = "show3"
+    # test_input = transcribe_audio(filename, device="cpu")
+    # output = call_gemini_segmentation(test_input)
+    # print(output[:2])
+    # save_dict_to_json(output, filename)
     # start Flask service
-    # app.run(host="0.0.0.0", port=5000)
+    app.run(host="0.0.0.0", port=5000)
