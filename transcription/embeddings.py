@@ -13,6 +13,7 @@ import os
 import numpy as np
 from typing import Optional
 
+import torch
 # from Standup4AI_main.URL_videos import get_standup_video_urls
 from torch.nn.utils.rnn import pad_sequence
 from resemblyzer import VoiceEncoder, preprocess_wav
@@ -32,7 +33,12 @@ os.makedirs(transcript_dir, exist_ok=True)
 # device = "cuda" if torch.cuda.is_available() else "cpu"
 # device = "cpu"
 
-def transcribe_audio(audio_name, transcript_dir=transcript_dir, device="cpu") -> Optional[str]:
+def get_default_device():
+    return "cuda" if torch.cuda.is_available() else "cpu"
+
+def transcribe_audio(audio_name, transcript_dir=transcript_dir, device=None) -> Optional[str]:
+    if device is None:
+        device = get_default_device()
     # Initializing transcription models
     # Alignment and encoder models are for timestamps and comedian/audience detection
     model = whisperx.load_model("large-v3", device=device, compute_type="float16" if device=="cuda" else "int8", language="en")
@@ -122,6 +128,6 @@ def transcribe_audio(audio_name, transcript_dir=transcript_dir, device="cpu") ->
 
 if __name__ == "__main__":
     print(f"Transcribing show3.wav...")
-    result_str = transcribe_audio("show3", device="cpu")
+    result_str = transcribe_audio("show3")
     if result_str:
         print(result_str)

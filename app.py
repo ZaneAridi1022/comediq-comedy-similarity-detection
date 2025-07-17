@@ -25,7 +25,7 @@ def process_audio():
     # remove extension
     filename_no_ext = os.path.splitext(filename)[0]
     # 1. transcribe audio to text
-    text = transcribe_audio(filename_no_ext, device="cpu")
+    text = transcribe_audio(filename_no_ext)
     # 2. segment text
     segmentation = call_gemini_segmentation(text)
     # 3. return segmentation result
@@ -60,7 +60,7 @@ def api_text_to_db():
 
 if __name__ == "__main__":
     # filename = "show3"
-    # test_input = transcribe_audio(filename, device="cpu")
+    # test_input = transcribe_audio(filename)
     # output = call_gemini_segmentation(test_input)
     # print(output[:2])
     # save_dict_to_json(output, filename)
