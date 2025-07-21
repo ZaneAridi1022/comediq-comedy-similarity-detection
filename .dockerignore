@@ -25,6 +25,7 @@ Thumbs.db
 .idea/
 .promptx/
 test/
+elevenlabs/
 
 # Data/output (ignore results, transcripts, but keep audio)
 

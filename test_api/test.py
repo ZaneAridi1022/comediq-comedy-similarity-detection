@@ -26,7 +26,7 @@ if segmentation:
     print("\nUploading to DB...")
     resp2 = requests.post(TEXT_TO_DB_URL, json=payload)
     print("/text_to_db/ response:", resp2.status_code)
-    print(resp2.text)
+    # print(resp2.text)
     resp2.raise_for_status()
 else:
     print("No segmentation result to upload to DB.") 
