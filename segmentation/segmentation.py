@@ -74,6 +74,16 @@ def extract_jokes(segmentation_data: List[Dict], comedian: str = "") -> List[Dic
 
     return result
 
+def laugh_statistics(raw_text, segmentation_data):
+    for chunk in segmentation_data:
+        for bit in chunk.get("bits", []):
+            for joke in bit.get("jokes", []):
+                start_time  = joke.get("start_time", -1)
+                end_time  = joke.get("end_time", -1)
+                
+    return
+
+
 
 if __name__ == "__main__":
     test_input = '''[0.03 - 1.17] [Comedian] Like, I'm from South Philly.
