@@ -7,16 +7,6 @@ import os
 import re
 
 
-def process_output(filepath):
-    with open(filepath, 'r') as f:
-        data = json.load(f)
-    
-    for i in data["segments"]:
-        i.pop("words")
-
-    return data
-
-
 def transcribe_local_audio(base_name, language_code="eng"):
     load_dotenv()
     current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -56,11 +46,17 @@ def transcribe_local_audio(base_name, language_code="eng"):
     return to_serializable(result)
 
 
-def save_result_json(data, filename):
-    transcripts_dir = os.path.join(os.path.dirname(__file__), "transcripts")
-    if not os.path.exists(transcripts_dir):
-        os.makedirs(transcripts_dir)
-    output_path = os.path.join(transcripts_dir, f"{filename}.json")
+def save_result_json(data, filename_or_path):
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    if os.path.isabs(filename_or_path):
+        output_path = filename_or_path
+    else:
+        output_path = os.path.join(base_dir, filename_or_path)
+    if not output_path.endswith('.json'):
+        output_path += '.json'
+    out_dir = os.path.dirname(output_path)
+    if out_dir and not os.path.exists(out_dir):
+        os.makedirs(out_dir)
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     return output_path
@@ -125,7 +121,7 @@ def split_words_to_sentences(transcript_dict):
 
 def extract_audio_events(transcript_dict):
     words = transcript_dict.get("words", [])
-    event_types = {"laugh", "cheer", "applause"}
+    event_types = {"laughs", "cheer", "applause", "clapping", "laughing", "cheering"}
     events = []
     for w in words:
         if w.get("type") == "audio_event":
@@ -143,16 +139,50 @@ def extract_audio_events(transcript_dict):
     return events
 
 
+def enrich_jokes_with_events(segmentation, events, window=2.0):
+
+    event_types = ["laughs", "cheer", "applause", "clapping", "laughing", "cheering"]
+
+    def enrich_joke(joke):
+        start = joke["start_time"]
+        end = joke["end_time"] + window
+        counts = {etype: 0 for etype in event_types}
+        durations = {etype: 0.0 for etype in event_types}
+        for e in events:
+            if e["type"] in event_types and e["start"] < end and e["end"] > start:
+                counts[e["type"]] += 1
+                overlap_start = max(start, e["start"])
+                overlap_end = min(end, e["end"])
+                durations[e["type"]] += max(0.0, overlap_end - overlap_start)
+        joke["event_counts"] = counts
+        joke["event_durations"] = durations
+
+    for chunk in segmentation:
+        for bit in chunk.get("bits", []):
+            for joke in bit.get("jokes", []):
+                enrich_joke(joke)
+    return segmentation
+
+
 if __name__ == "__main__":
     base_name = "show3"
-    input_path = os.path.join(os.path.dirname(__file__), "transcripts", f"{base_name}.json")
-    with open(input_path, "r", encoding="utf-8") as f:
+
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    transcript_path = os.path.join(current_dir, "transcripts", f"{base_name}_elevenlabs.json")
+    with open(transcript_path, "r", encoding="utf-8") as f:
         result = json.load(f)
-    # sentences = split_words_to_sentences(result)
-    # processed_path = save_result_json(sentences, base_name + "_processed")
-    # print(f"Processed sentences saved to {processed_path}")
+
+    seg_path = os.path.join(os.path.dirname(__file__), "segmentation_results", f"{base_name}.json")
+    with open(seg_path, "r", encoding="utf-8") as f:
+        seg_data = json.load(f)
 
     events = extract_audio_events(result)
-    print(events[:5])
+    # print(events[:10])
+
+    # enrich
+    enriched_seg = enrich_jokes_with_events(seg_data, events)
+
+    save_result_json(enriched_seg, f"results/{base_name}_enriched.json")
+    print(f"Enriched jokes saved to results/{base_name}_enriched.json")
 
         

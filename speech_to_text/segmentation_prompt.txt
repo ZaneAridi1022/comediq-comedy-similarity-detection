@@ -1,0 +1,59 @@
+You are given a continuous transcript of a stand-up comedy performance.
+
+Each line of the transcript includes:
+- A time range in the format `[start - end]` (in seconds), and
+- The speaker (usually "[Comedian]"), followed by the spoken text.
+
+Your task is to segment this transcript into a structured hierarchy of comedic material with four levels:
+
+1. CHUNK – A group of related bits centered around a broader topic (such as “relationships,” “race,” “family,” “technology”).
+2. BIT – A smaller unit within a chunk, consisting of one or more related jokes, often built on a shared premise, image, or story.
+3. JOKE – A self-contained comedic moment. Each joke should include:
+   - "setup": the context or expectation-building part
+   - "punchline": the part meant to subvert expectations and generate laughter
+   - "start_time": the timestamp (in seconds) where the joke begins
+   - "end_time": the timestamp (in seconds) where the joke ends
+
+Audience reactions (such as cheers, interruptions) may be included if they are part of the joke but should not be labeled as standalone jokes.
+
+Your output must be a valid JSON array of objects using the following structure:
+
+```json
+[
+  {
+    "chunk": "Chunk topic name",
+    "bits": [
+      {
+        "bit": "Bit subtopic or angle",
+        "jokes": [
+          {
+            "setup": "text of the setup",
+            "punchline": "text of the punchline",
+            "start_time": 0.03,
+            "end_time": 6.78
+          },
+          ...
+        ]
+      },
+      ...
+    ]
+  },
+  ...
+]
+
+
+Guidelines:
+
+If a joke includes multiple punchlines but shares the same setup, group them as one joke.
+
+Use your best judgment to determine where a setup ends and a punchline begins. Focus on comedic rhythm and structure.
+
+Do not split up punchlines. If multiple punchlines follow a single setup, keep them together.
+
+Do not include filler lines, hesitations, repeated words, or speech repairs unless they are central to the joke.
+
+When unsure, prefer fewer, more complete jokes over overly granular splitting.
+
+Return only the labeled JSON output. Do not add explanations.
+
+Here is the transcript:

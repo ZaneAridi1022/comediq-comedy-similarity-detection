@@ -1,6 +1,6 @@
 from flask import Flask, request, jsonify
-from transcription.embeddings import transcribe_audio
-from segmentation.segmentation import call_gemini_segmentation, save_dict_to_json, extract_jokes
+from speech_to_text.embeddings import transcribe_audio
+from speech_to_text.segmentation import call_gemini_segmentation, save_dict_to_json, extract_jokes
 from database.db import upload_text
 import os
 from speech_to_text.speech import split_words_to_sentences, save_result_json, transcribe_local_audio
