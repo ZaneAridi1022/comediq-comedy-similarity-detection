@@ -17,10 +17,10 @@ def process_output(filepath):
     return data
 
 
-def transcribe_local_audio(audio_path, language_code="eng"):
+def transcribe_local_audio(base_name, language_code="eng"):
     load_dotenv()
     current_dir = os.path.dirname(os.path.abspath(__file__))
-    abs_audio_path = os.path.join(current_dir, audio_path) if not os.path.isabs(audio_path) else audio_path
+    abs_audio_path = os.path.join(current_dir, "audio", f"{base_name}.wav")
     elevenlabs = ElevenLabs(
         api_key=os.getenv("ELEVENLABS_API_KEY"),
     )
@@ -57,10 +57,10 @@ def transcribe_local_audio(audio_path, language_code="eng"):
 
 
 def save_result_json(data, filename):
-    results_dir = os.path.join(os.path.dirname(__file__), "results")
-    if not os.path.exists(results_dir):
-        os.makedirs(results_dir)
-    output_path = os.path.join(results_dir, f"{filename}.json")
+    transcripts_dir = os.path.join(os.path.dirname(__file__), "transcripts")
+    if not os.path.exists(transcripts_dir):
+        os.makedirs(transcripts_dir)
+    output_path = os.path.join(transcripts_dir, f"{filename}.json")
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     return output_path
@@ -121,15 +121,38 @@ def split_words_to_sentences(transcript_dict):
         sentences.append(current.copy())
 
     return sentences
+    
+
+def extract_audio_events(transcript_dict):
+    words = transcript_dict.get("words", [])
+    event_types = {"laugh", "cheer", "applause"}
+    events = []
+    for w in words:
+        if w.get("type") == "audio_event":
+            text_clean = w.get("text", "").lower().strip()
+            if text_clean.startswith("(") and text_clean.endswith(")"):
+                text_clean = text_clean[1:-1].strip()
+            if text_clean in event_types:
+                events.append({
+                    "type": text_clean,
+                    "start": w["start"],
+                    "end": w["end"],
+                    "speaker_id": w.get("speaker_id")
+                })
+    events.sort(key=lambda x: x["start"])
+    return events
 
 
 if __name__ == "__main__":
     base_name = "show3"
-    input_path = os.path.join(os.path.dirname(__file__), "results", f"{base_name}.json")
+    input_path = os.path.join(os.path.dirname(__file__), "transcripts", f"{base_name}.json")
     with open(input_path, "r", encoding="utf-8") as f:
         result = json.load(f)
-    sentences = split_words_to_sentences(result)
-    processed_path = save_result_json(sentences, base_name + "_processed")
-    print(f"Processed sentences saved to {processed_path}")
+    # sentences = split_words_to_sentences(result)
+    # processed_path = save_result_json(sentences, base_name + "_processed")
+    # print(f"Processed sentences saved to {processed_path}")
+
+    events = extract_audio_events(result)
+    print(events[:5])
 
         

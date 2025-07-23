@@ -171,12 +171,12 @@
     "text": " Nice, yes.",
     "speaker": "speaker_2",
     "start": 38.659,
-    "end": 39.239
+    "end": 39.259
   },
   {
     "text": "(laughs)",
     "speaker": "speaker_4",
-    "start": 39.239,
+    "start": 39.86,
     "end": 39.899
   },
   {
@@ -186,7 +186,7 @@
     "end": 40.6
   },
   {
-    "text": " But yeah, I c- I'm from a small town and, yeah, the heroin pu- uh, problem's got pretty out of control.",
+    "text": " But yeah, I'm from a small town and, yeah, the heroin pro- uh, problems got pretty out of control.",
     "speaker": "speaker_2",
     "start": 40.6,
     "end": 45.019
@@ -216,33 +216,33 @@
     "end": 57.199
   },
   {
-    "text": " But if you keep cal- following the path long enough, eventually the path will end and you will find a vending machine that only dispenses Narcan.",
+    "text": " But if you keep go- following the path long enough, eventually the path will end and you will find a vending machine that only dispenses Narcan.",
     "speaker": "speaker_2",
     "start": 57.199,
     "end": 64.639
   },
   {
     "text": "(laughs)",
-    "speaker": "speaker_3",
+    "speaker": "speaker_2",
     "start": 64.779,
     "end": 66.099
   },
   {
+    "text": "(laughs)",
+    "speaker": "speaker_3",
+    "start": 66.099,
+    "end": 66.119
+  },
+  {
     "text": "Yeah, it's a bit of a buzzkill.",
     "speaker": "speaker_2",
-    "start": 66.099,
+    "start": 66.119,
     "end": 67.519
   },
   {
-    "text": "(laughs)",
-    "speaker": "speaker_3",
-    "start": 67.539,
-    "end": 68.039
-  },
-  {
-    "text": "It's like, it's really just, like, a depressing game of, uh, a round of the game Candy Land.",
+    "text": " It's like, it's really just like a depressing game of, uh, a round of the game Candyland.",
     "speaker": "speaker_2",
-    "start": 68.039,
+    "start": 67.519,
     "end": 71.639
   },
   {
@@ -252,7 +252,7 @@
     "end": 72.059
   },
   {
-    "text": "But instead of, like, you know, ending up in Candy Castle, you kind of just, like, crash into withdrawal.",
+    "text": "But instead of like, you know, ending up in Candy Castle, you kind of just, like, crash into withdrawal.",
     "speaker": "speaker_2",
     "start": 72.059,
     "end": 77.139
@@ -276,15 +276,9 @@
     "end": 80.339
   },
   {
-    "text": " I do think it's a good idea they're trying to clean up town, but the problem is that the way Narcan works, as soon as you inject someone with Narcan, that completely kills their high.",
+    "text": " I do think it's a good idea they're trying to clean up town, but the problem is that the way Narcan works, as soon as you inject someone with Narcan, that completely kills their high, which is why I will never inject someone with Narcan.",
     "speaker": "speaker_2",
     "start": 80.339,
-    "end": 88.499
-  },
-  {
-    "text": " Which is why I will never inject someone with Narcan.",
-    "speaker": "speaker_2",
-    "start": 88.499,
     "end": 92.219
   },
   {
@@ -294,9 +288,15 @@
     "end": 92.579
   },
   {
-    "text": "  It's like, you know how drug addicts are, like, violent, unpredictable?",
+    "text": "Yeah.",
+    "speaker": "speaker_3",
+    "start": 92.579,
+    "end": 92.579
+  },
+  {
+    "text": "It's like, you know how drug addicts are, like, violent, unpredictable?",
     "speaker": "speaker_2",
-    "start": 92.219,
+    "start": 92.579,
     "end": 95.099
   },
   {
@@ -306,15 +306,15 @@
     "end": 97.259
   },
   {
-    "text": " I think we need, like, a bit of a two-part system, so in the vending machine you do have Narcan, but then you'll also have pepper spray, you know.",
+    "text": " I think we need, like, a bit of a two-part system so in the vending machine you do have Narcan, but then you also have pepper spray.",
     "speaker": "speaker_2",
     "start": 97.259,
-    "end": 103.019
+    "end": 102.819
   },
   {
-    "text": " You need to protect yourself, so that way you can inject that motherfucker with Narcan, pepper spray him.",
+    "text": " You know, you need to protect yourself so that way you can inject that motherfucker with Narcan, pepper spray him.",
     "speaker": "speaker_2",
-    "start": 103.019,
+    "start": 102.819,
     "end": 107.139
   },
   {
@@ -336,15 +336,9 @@
     "end": 110.379
   },
   {
-    "text": "(laughs)",
-    "speaker": "speaker_3",
-    "start": 110.439,
-    "end": 112.219
-  },
-  {
-    "text": "Um, I've ha- I've had a lot of jobs, guys.",
+    "text": " Um, I've had- I've had a lot of jobs, guys.",
     "speaker": "speaker_2",
-    "start": 112.219,
+    "start": 110.379,
     "end": 114.119
   },
   {
@@ -354,7 +348,7 @@
     "end": 116.019
   },
   {
-    "text": " And, uh, before we were l- living in New York City I was a commercial salmon fisherman in Alaska.",
+    "text": " And, uh, before moving, uh, living in New York City, I was a commercial salmon fisherman in Alaska.",
     "speaker": "speaker_2",
     "start": 116.019,
     "end": 120.399
@@ -384,7 +378,7 @@
     "end": 122.179
   },
   {
-    "text": " It's a, it was a cool job.",
+    "text": " It's a- it was a cool job.",
     "speaker": "speaker_2",
     "start": 122.179,
     "end": 123.079
@@ -402,27 +396,27 @@
     "end": 126.079
   },
   {
-    "text": " That's, you know, anything to make your dad proud, you know.",
+    "text": " That's, you know, anything to make your dad proud, you know?",
     "speaker": "speaker_2",
     "start": 126.079,
     "end": 128.619
   },
   {
     "text": "(laughs)",
-    "speaker": "speaker_3",
+    "speaker": "speaker_4",
     "start": 128.679,
     "end": 130.119
   },
   {
-    "text": "But yeah, you ba- you make your money based off how, how many fish you kill.",
+    "text": "But yeah, you ba- you make your money based off how- how many fish you kill.",
     "speaker": "speaker_2",
     "start": 130.119,
-    "end": 133.539
+    "end": 133.519
   },
   {
     "text": " And we killed ",
     "speaker": "speaker_2",
-    "start": 133.539,
+    "start": 133.519,
     "end": 134.199
   },
   {
@@ -450,7 +444,7 @@
     "end": 137.779
   },
   {
-    "text": " Like, in a, like, a jarring amount of fish.",
+    "text": " Like, a- like, a jarring amount of fish.",
     "speaker": "speaker_2",
     "start": 137.779,
     "end": 139.739
@@ -462,15 +456,15 @@
     "end": 141.219
   },
   {
-    "text": " No one seems to care because it's fish, they're just, like, happy to have, you know, salmon for $20 a pound in the, in the supermarket.",
+    "text": " No one seems to care because it's fish, they're just, like, happy to have, you know, salmon for $20 a pound in the- in the supermarket.",
     "speaker": "speaker_2",
     "start": 141.219,
-    "end": 146.039
+    "end": 146.059
   },
   {
     "text": " But you could never do that with any other animal.",
     "speaker": "speaker_2",
-    "start": 146.039,
+    "start": 146.059,
     "end": 147.899
   },
   {
@@ -505,36 +499,36 @@
   },
   {
     "text": "(laughs)",
-    "speaker": "speaker_3",
+    "speaker": "speaker_4",
     "start": 155.999,
-    "end": 156.679
+    "end": 156.379
   },
   {
     "text": "No.",
     "speaker": "speaker_2",
-    "start": 156.679,
-    "end": 157.119
+    "start": 156.379,
+    "end": 156.479
   },
   {
-    "text": " No, you'd have PETA, PETA activists throwing bricks through your living room window.",
+    "text": " No, you'd have PETA- PETA activists throwing bricks through your living room window.",
     "speaker": "speaker_2",
-    "start": 157.119,
+    "start": 156.479,
     "end": 160.599
   },
   {
     "text": "(laughs)",
     "speaker": "speaker_1",
     "start": 160.599,
-    "end": 162.419
+    "end": 162.439
   },
   {
-    "text": "Uh, when you're in Alaska as a fisherman you spend most of your time in the boat yard.",
+    "text": "Uh, when you're in Alaska as a fisherman, you spend most of your time in the boatyard.",
     "speaker": "speaker_2",
-    "start": 162.419,
+    "start": 162.439,
     "end": 165.739
   },
   {
-    "text": " The boat yard is the scariest place I've ever been.",
+    "text": " The boatyard is the scariest place I've ever been.",
     "speaker": "speaker_2",
     "start": 165.739,
     "end": 167.899
@@ -546,7 +540,7 @@
     "end": 169.799
   },
   {
-    "text": " It's got, it's got all the classic stereotypes of prison.",
+    "text": " It's got- it's got all the classic stereotypes of prison.",
     "speaker": "speaker_2",
     "start": 169.799,
     "end": 172.439
@@ -555,61 +549,55 @@
     "text": " It's got past convicts, it's got some present convicts somehow, it's got some future convicts.",
     "speaker": "speaker_2",
     "start": 172.439,
-    "end": 177.839
+    "end": 177.799
   },
   {
-    "text": " Like, the shower line is really, like, indicative of how much of it is like prison.",
+    "text": " Like, the shower line is really, like, indicative of how much it is like prison.",
     "speaker": "speaker_2",
-    "start": 177.839,
+    "start": 177.799,
     "end": 181.439
   },
   {
     "text": " It's got, like, that shower pressure, you know, that feels like you just committed a hate crime.",
     "speaker": "speaker_2",
     "start": 181.439,
-    "end": 184.619
+    "end": 184.579
   },
   {
     "text": " It feels like you're being punished.",
     "speaker": "speaker_2",
-    "start": 184.619,
+    "start": 184.579,
     "end": 186.379
   },
   {
-    "text": " But if you're not, if you're not showering, you know, most of the, the rest of the night everyone's just kind of, like, huddled around these burn barrels, you know.",
+    "text": " But if you're not- if you're not showering, you know, most of the- the rest of the night, everyone's just kind of, like, huddled around these burn barrels.",
     "speaker": "speaker_2",
     "start": 186.379,
-    "end": 192.999
+    "end": 192.799
   },
   {
-    "text": " Trying to stay warm, trying to stay drunk.",
+    "text": " You know, trying to stay warm, trying to stay drunk.",
     "speaker": "speaker_2",
-    "start": 192.999,
-    "end": 194.579
+    "start": 192.799,
+    "end": 194.619
   },
   {
-    "text": "(laughs)",
-    "speaker": "speaker_3",
-    "start": 194.579,
-    "end": 195.059
-  },
-  {
-    "text": "But there are some pretty, like, unsavory characters who will roll up.",
+    "text": " But there are some pretty, like, unsavory characters who will roll up.",
     "speaker": "speaker_2",
-    "start": 195.059,
+    "start": 194.619,
     "end": 198.299
   },
   {
-    "text": " I had this one guy roll up to me at this burn barrel and he goes, \"This here, uh, reminds me of one of them smut pots.\" It's like, a smut pot?",
+    "text": " I had this one guy roll up to me at this burn barrel and he goes, \"This here, uh, reminds me of one of them smut pots.\" It's like, \"A smut pot?",
     "speaker": "speaker_2",
     "start": 198.299,
     "end": 205.919
   },
   {
-    "text": " I hope I never find out what a smut pot is.",
+    "text": " I hope I never find out what a smut pot is.\" ",
     "speaker": "speaker_2",
     "start": 205.919,
-    "end": 208.659
+    "end": 208.679
   },
   {
     "text": "(laughs)",
@@ -618,21 +606,15 @@
     "end": 209.179
   },
   {
-    "text": "A sm- a smut pot sounds like the first draft for, like, the gas chambers of Auschwitz ",
+    "text": "A- a smut pot sounds like the first draft for, like, the gas chambers of Auschwitz.",
     "speaker": "speaker_2",
     "start": 209.179,
-    "end": 213.199
+    "end": 213.239
   },
   {
     "text": "(laughs)",
     "speaker": "speaker_2",
-    "start": 213.199,
-    "end": 214.179
-  },
-  {
-    "text": ".",
-    "speaker": "speaker_2",
-    "start": 214.179,
+    "start": 213.259,
     "end": 214.179
   },
   {
@@ -654,7 +636,7 @@
     "end": 222.939
   },
   {
-    "text": " I think we're gonna...",
+    "text": " I think I'm gonna...",
     "speaker": "speaker_2",
     "start": 222.939,
     "end": 224.339
@@ -684,13 +666,13 @@
     "end": 230.199
   },
   {
-    "text": " Like, I had this one fishermen friend, and he was just, like, kind of homophobic.",
+    "text": " Like, I had this one fishermen friend, and he was just kind of homophobic.",
     "speaker": "speaker_2",
     "start": 230.199,
     "end": 233.259
   },
   {
-    "text": " So I'd fuck with him a little bit, and I would be like, I'd say, \"Kyle, like, how much money would it take for you to suck a dick?\" And he's like, \"Bro, I wouldn't even consider it for less than $150,000.\" $150,000?",
+    "text": " So I'd fuck with him a little bit and I would be like, I'd say, \"Kyle, like, how much money would it take for you to suck a dick?\" And he's like, \"Bro, I wouldn't even consider it for less than $150,000.\" $150,000?",
     "speaker": "speaker_2",
     "start": 233.259,
     "end": 245.519
@@ -711,34 +693,28 @@
     "text": "What, are you afraid you're gonna suck one dick, then just get addicted to sucking cock?",
     "speaker": "speaker_2",
     "start": 248.139,
-    "end": 250.839
+    "end": 250.859
   },
   {
     "text": "(laughs)",
     "speaker": "speaker_2",
-    "start": 250.839,
-    "end": 251.239
+    "start": 250.859,
+    "end": 250.959
   },
   {
     "text": "(laughs)",
     "speaker": "speaker_3",
-    "start": 251.239,
-    "end": 251.379
+    "start": 250.959,
+    "end": 250.999
   },
   {
-    "text": "Like, if you're that afraid, man, you're...",
+    "text": "Like, if you're that afraid, man, you're- it's too far.",
     "speaker": "speaker_2",
-    "start": 251.379,
-    "end": 252.799
-  },
-  {
-    "text": " it's too far.",
-    "speaker": "speaker_2",
-    "start": 252.799,
+    "start": 250.999,
     "end": 253.459
   },
   {
-    "text": " You're, you've gone too far.",
+    "text": " You're- you've gone too far.",
     "speaker": "speaker_2",
     "start": 253.459,
     "end": 254.579
@@ -774,19 +750,25 @@
     "end": 264.779
   },
   {
-    "text": " Uh, gr- when I moved to New York City, the apps, dude, they fucked me up.",
+    "text": " Uh, gr-...",
     "speaker": "speaker_2",
     "start": 264.779,
+    "end": 265.679
+  },
+  {
+    "text": " When I moved to New York City, the apps, dude, they fucked me up.",
+    "speaker": "speaker_2",
+    "start": 265.679,
     "end": 268.019
   },
   {
-    "text": " 'Cause, you know, in a small town, you know, I'm just, like, not used to, like, people, you know.",
+    "text": " 'Cause, you know, in a small town, you know, I'm just, like, not used to, like, people, you know?",
     "speaker": "speaker_2",
     "start": 268.019,
     "end": 271.279
   },
   {
-    "text": " In a small town you have two things on the apps.",
+    "text": " In a small town, you have two things on the apps.",
     "speaker": "speaker_2",
     "start": 271.279,
     "end": 273.059
@@ -795,7 +777,7 @@
     "text": " You have bots and you have felons.",
     "speaker": "speaker_2",
     "start": 273.059,
-    "end": 275.499
+    "end": 275.539
   },
   {
     "text": "(laughs)",
@@ -804,51 +786,51 @@
     "end": 276.519
   },
   {
-    "text": "  And the bots are the better end of the deal, you know.",
+    "text": "  And the bots are the better end of the deal, you know?",
     "speaker": "speaker_2",
-    "start": 275.499,
-    "end": 278.659
+    "start": 275.539,
+    "end": 278.639
   },
   {
     "text": " The bots have teeth.",
     "speaker": "speaker_2",
-    "start": 278.659,
+    "start": 278.639,
     "end": 279.719
   },
   {
-    "text": " Uh, teeth fucking rule, dude.",
+    "text": " The teeth fucking rule, dude.",
     "speaker": "speaker_2",
     "start": 279.719,
-    "end": 281.679
+    "end": 281.719
   },
   {
     "text": " But here's what it's like swiping in a small town.",
     "speaker": "speaker_2",
-    "start": 281.679,
+    "start": 281.719,
     "end": 284.759
   },
   {
-    "text": " You'll swipe four times, and then you'll run out of people.",
+    "text": " You'll swipe four times and then you'll run out of people.",
     "speaker": "speaker_2",
     "start": 284.759,
     "end": 288.119
   },
   {
-    "text": "That's so true.",
-    "speaker": "speaker_3",
-    "start": 288.199,
-    "end": 288.599
+    "text": " And then Tinder becomes so cool.",
+    "speaker": "speaker_2",
+    "start": 288.119,
+    "end": 290.679
   },
   {
-    "text": "And then Tinder becomes so cool.",
+    "text": " Tinder will hit you with a notification that says, \"Hey, man.",
     "speaker": "speaker_2",
-    "start": 289.059,
-    "end": 290.699
+    "start": 290.679,
+    "end": 292.819
   },
   {
-    "text": " Tinder will hit you with a notification that says, \"Hey man, are you ready to go global?\" It's like, wow, that is so, that is so devastating.",
+    "text": " Are you ready to go global?\" It's like, wow, that is so- that is so devastating.",
     "speaker": "speaker_2",
-    "start": 290.699,
+    "start": 292.819,
     "end": 297.759
   },
   {
@@ -864,7 +846,7 @@
     "end": 301.819
   },
   {
-    "text": " I, I matched with a paraplegic girl this year, but I didn't realize she was paraplegic.",
+    "text": " I- I matched with a paraplegic girl this year, but I didn't realize she was paraplegic.",
     "speaker": "speaker_2",
     "start": 301.819,
     "end": 306.039
@@ -873,24 +855,24 @@
     "text": " I just saw this picture of this cute girl on a scooter exiting a van.",
     "speaker": "speaker_2",
     "start": 306.039,
-    "end": 309.339
+    "end": 309.359
   },
   {
-    "text": " And I'm dumb, so I, uh, I was like, \"A scooter in every photo?",
+    "text": " And I'm dumb so I, uh, I was like, \"A scooter in every photo?",
     "speaker": "speaker_2",
-    "start": 309.339,
+    "start": 309.359,
     "end": 312.639
   },
   {
     "text": " What?",
     "speaker": "speaker_2",
     "start": 312.639,
-    "end": 313.359
+    "end": 313.419
   },
   {
     "text": " This girl's hilarious.",
     "speaker": "speaker_2",
-    "start": 313.359,
+    "start": 313.419,
     "end": 314.599
   },
   {
@@ -948,28 +930,22 @@
     "end": 331.119
   },
   {
-    "text": " Every day since the accident.\" ",
+    "text": " Every day since the accident.\" And so...",
     "speaker": "speaker_2",
     "start": 331.119,
-    "end": 332.539
+    "end": 333.339
   },
   {
-    "text": "(laughs)",
-    "speaker": "speaker_1",
-    "start": 332.539,
-    "end": 332.579
-  },
-  {
-    "text": "And so, uh, yeah, I didn't get a date.",
+    "text": " Yeah, I didn't get a date.",
     "speaker": "speaker_2",
-    "start": 332.579,
+    "start": 333.339,
     "end": 334.859
   },
   {
     "text": " I got screwed.",
     "speaker": "speaker_2",
     "start": 334.859,
-    "end": 335.499
+    "end": 335.479
   },
   {
     "text": "(laughs)",
@@ -980,19 +956,13 @@
   {
     "text": "  Um, I will say that the women in this town, they are, they are bold on the apps.",
     "speaker": "speaker_2",
-    "start": 335.499,
+    "start": 335.479,
     "end": 339.999
   },
   {
-    "text": " I matched with this one girl and it said, her bio said, \"Looking for a guy to split a bottle of wine with and eat me out.\" I was like, \"I could never pull that off.\" Imagine if that was my bio.",
+    "text": " I matched with this one girl and it said, her bio said, \"Looking for a guy to split a bottle of wine with and eat me out.\" I was like, \"I could never pull that off.\" Imagine if that was my bio, imagine if I tried that.",
     "speaker": "speaker_2",
     "start": 339.999,
-    "end": 348.179
-  },
-  {
-    "text": " Imagine if I tried that.",
-    "speaker": "speaker_2",
-    "start": 348.179,
     "end": 349.139
   },
   {
@@ -1002,15 +972,15 @@
     "end": 352.439
   },
   {
-    "text": " What do you, what do you say?\" All right, guys.",
+    "text": " What do you- what do you say?\" All right, guys.",
     "speaker": "speaker_2",
     "start": 352.439,
-    "end": 355.379
+    "end": 355.339
   },
   {
     "text": " That's my time.",
     "speaker": "speaker_2",
-    "start": 355.379,
+    "start": 355.339,
     "end": 355.879
   },
   {
@@ -1026,21 +996,27 @@
     "end": 357.639
   },
   {
-    "text": "(applause)",
+    "text": "Whoo, Whoo!",
     "speaker": "speaker_1",
-    "start": 358.159,
-    "end": 361.179
+    "start": 358.079,
+    "end": 358.759
   },
   {
-    "text": " All right.",
+    "text": "(applause)",
     "speaker": "speaker_1",
-    "start": 361.179,
-    "end": 365.039
+    "start": 364.619,
+    "end": 364.819
+  },
+  {
+    "text": "  All right.",
+    "speaker": "speaker_1",
+    "start": 358.759,
+    "end": 365.059
   },
   {
     "text": " Coming to the stage right now, we got someone-",
     "speaker": "speaker_1",
-    "start": 365.039,
+    "start": 365.059,
     "end": 367.119
   }
 ]

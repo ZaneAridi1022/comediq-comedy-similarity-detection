@@ -3,6 +3,8 @@ from transcription.embeddings import transcribe_audio
 from segmentation.segmentation import call_gemini_segmentation, save_dict_to_json, extract_jokes
 from database.db import upload_text
 import os
+from speech_to_text.speech import split_words_to_sentences, save_result_json, transcribe_local_audio
+import json
 
 app = Flask(__name__)
 
@@ -58,6 +60,16 @@ def api_text_to_db():
     return jsonify({"status": "uploaded", "jokes": res})
 
 
+def speech_to_text(filename):
+    result = transcribe_local_audio(filename)
+    output_path = save_result_json(result, filename)
+    print(f"Transcription saved to {output_path}")
+    sentences = split_words_to_sentences(result)
+    # processed_path = save_result_json(sentences, filename + "_processed")
+    # print(f"Processed sentences saved to {processed_path}")
+    return sentences
+
+
 if __name__ == "__main__":
     # filename = "show3"
     # test_input = transcribe_audio(filename)
@@ -65,4 +77,15 @@ if __name__ == "__main__":
     # print(output[:2])
     # save_dict_to_json(output, filename)
     # start Flask service
-    app.run(host="0.0.0.0", port=5000)
+
+    base_name = "show3"
+    processed_path = os.path.join(os.path.dirname(__file__), "speech_to_text", "results", f"{base_name}_processed.json")
+    with open(processed_path, "r", encoding="utf-8") as f:
+        processed_sentences = json.load(f)
+
+    input_text = "\n".join([s["text"] for s in processed_sentences if s.get("text")])
+    segmentation = call_gemini_segmentation(input_text)
+    save_dict_to_json(segmentation, base_name + "_segmentation_elevenlabs")
+    print(f"Segmentation saved to speech_to_text/results/{base_name}_segmentation_elevenlabs.json")
+
+    # app.run(host="0.0.0.0", port=5000)
