@@ -9,4 +9,6 @@ ffmpeg-python==0.2.0
 nltk==3.9.1
 numpy==1.24.4
 resemblyzer==0.1.4
-google-generativeai>=0.3.0 
+google-generativeai>=0.3.0
+sentence-transformers>=2.2.0
+scikit-learn>=1.0.0 

@@ -44,15 +44,25 @@ Your output must be a valid JSON array of objects using the following structure:
 
 Guidelines:
 
-If a joke includes multiple punchlines but shares the same setup, group them as one joke.
+Use your best judgment to determine where a setup ends and a punchline begins. Focus on comedic rhythm and structure, not on grammatical sentence boundaries.
 
-Use your best judgment to determine where a setup ends and a punchline begins. Focus on comedic rhythm and structure.
+Do not split up punchlines. If multiple punchlines follow a single setup, group them as one joke. A joke can contain multiple laugh moments if they are part of a single delivery.
 
-Do not split up punchlines. If multiple punchlines follow a single setup, keep them together.
+Avoid sentence-level over-segmentation. Rants, stories, or long punchlines (e.g. critiques, character analyses, observational humor) should be kept intact as one joke when they follow a shared premise or escalate continuously.
 
-Do not include filler lines, hesitations, repeated words, or speech repairs unless they are central to the joke.
+Prefer fewer, richer jokes over overly granular splitting. Do not cut based solely on sentence breaks or time pauses.
 
-When unsure, prefer fewer, more complete jokes over overly granular splitting.
+Filler words, hesitations, and repairs (e.g., “uh,” “you know,” “like”) should be excluded unless they contribute directly to the humor.
+
+If a long bit has multiple laugh points but shares a common angle, you may use multiple jokes, but only if they are separated by distinct premises or audience reactions.
+
+Try to keep the number of BITs per CHUNK between 1 and 4, and JOKEs per BIT between 1 and 4 unless strongly justified.
+
+Use concise but descriptive names for CHUNKs and BITs. For example:
+
+Chunk: "Anxiety and Self-Image"
+
+Bit: "Flight phobia advice from a friend"
 
 Return only the labeled JSON output. Do not add explanations.
 
