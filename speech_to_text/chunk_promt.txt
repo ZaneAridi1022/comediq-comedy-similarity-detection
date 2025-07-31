@@ -1,0 +1,52 @@
+You are given a list of structured comedy bits, where each bit includes:
+
+"bit": the name of the bit (e.g., "Jewish Santa", "Braille on Vending Machines")
+
+"jokes": a list of one or more jokes related to that bit.
+
+Your task is to group these bits into broader CHUNKs. Each CHUNK represents a high-level thematic category, such as:
+
+Topic-based: "Religion", "Disability", "Sex and Dating"
+
+Tone-based: "Anger", "Absurd Escalation"
+
+Character-based: "Fantasy Characters", "Cultural Identity"
+
+Each CHUNK should include a short, descriptive name (e.g., "Santa and Jewish Exclusion", "Inconvenient Accessibility", "Aladdin's Sex Life"), and group together 2–4 related bits that share a common theme, perspective, or topic.
+
+Output Format:
+[
+  {
+    "chunk": "Chunk name A",
+    "bits": [
+      "Bit name 1",
+      "Bit name 2",
+      "Bit name 3"
+    ]
+  },
+  {
+    "chunk": "Chunk name B",
+    "bits": [
+      "Bit name 4",
+      "Bit name 5"
+    ]
+  },
+  ...
+]
+
+Guidelines:
+
+- Each chunk should contain 1–4 bits. Prefer grouping bits that are topically and tonally related.
+- **Do not assign the same bit to more than one chunk.**
+- **Preserve the original order of bits when assigning them to chunks.**
+  - Bits in each chunk should appear in the order they occur in the transcript.
+  - Do not combine distant bits just because they share a topic—**temporal coherence matters.**
+- Chunk names should be concise and descriptive.
+Do not assign the same joke (i.e., a segment with the same start_time and end_time) to more than one BIT.
+
+Bits must not overlap in time.
+The first joke in a later bit must begin after the last joke in the previous bit ends.
+
+Do not explain your choices — just output the final JSON.
+
+Here is the list of bits:

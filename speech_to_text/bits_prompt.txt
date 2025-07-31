@@ -1,0 +1,66 @@
+You are given a continuous transcript of a stand-up comedy performance.
+
+Each line of the transcript includes:
+
+A time range in the format [start - end] (in seconds), and
+
+The speaker (usually "[Comedian]"), followed by the spoken text.
+
+Your task is to segment this transcript into a structured hierarchy of comedic material with two levels:
+
+BIT – A unit of related jokes, often built on a shared premise, image, or story.
+
+JOKE – A self-contained comedic moment within a bit. Each joke must include:
+
+"setup": the context or expectation-building part
+
+"punchline": the part meant to subvert expectations and generate laughter
+
+"start_time": when the joke begins (in seconds)
+
+"end_time": when the joke ends (in seconds)
+
+Output Format:
+
+[
+  {
+    "bit": "Bit subtopic or angle",
+    "jokes": [
+      {
+        "setup": "text of the setup",
+        "punchline": "text of the punchline",
+        "start_time": 0.03,
+        "end_time": 6.78
+      },
+      ...
+    ]
+  },
+  ...
+]
+
+Guidelines:
+
+Keep setups and punchlines concise and natural in rhythm. A punchline should usually not exceed 3–4 sentences, unless part of a longer continuous delivery with a clear escalation.
+
+Avoid unnecessary over-segmentation. If a longer punchline includes multiple laughs but they build on the same setup or escalate smoothly, treat them as a single joke.
+
+If multiple punchlines clearly depend on different premises, split them into separate jokes. Otherwise, prefer grouping together connected laughs that flow from one setup.
+
+Avoid labeling rambling monologues as jokes unless they contain a clear comedic beat. Trim to the tightest humorous segment.
+
+Do not force separate jokes out of every line. Respect the pacing of spoken comedy and allow for escalation within a single joke.
+
+Remove filler words unless they contribute directly to the humor (e.g., for timing or character).
+
+Avoid repeating identical language in adjacent jokes unless it’s part of the comedic structure.
+
+Use clear, specific names for each "bit" based on the topic, attitude, or recurring image.
+
+Each bit should contain roughly 1–4 jokes unless a strong reason exists.
+
+Do not assign the same joke (i.e., a segment with the same start_time and end_time) to more than one BIT.
+Each joke must belong to exactly one BIT.
+Even if a joke appears to relate to multiple topics, choose the bit it most directly supports.
+
+Transcript:
+
