@@ -3,11 +3,17 @@ from speech_to_text.embeddings import transcribe_audio
 from speech_to_text.segmentation import save_dict_to_json, extract_jokes, call_gemini_segmentation
 from speech_to_text.segmentation_V2 import Segmentation
 from database.db import upload_text
+from wrapper import wrapper
 import os
 
 app = Flask(__name__)
 
 
+@app.get("/health")
+def health():
+    return {"status": "ok"}
+
+    
 @app.route("/transcribe/", methods=["POST"])
 def api_transcribe():
     if "file" not in request.files:
@@ -95,6 +101,28 @@ def api_process_audio():
         })
     except Exception as e:
         return jsonify({"error": f"Segmentation error: {str(e)}"}), 500
+
+
+@app.route("/analyze/", methods=["POST"])
+def api_analyze():
+    if not request.is_json:
+        return jsonify({"error": "Request must be JSON with 'segmentation' field."}), 400
+    
+    req_json = request.get_json()
+    segmentation = req_json.get("segmentation")
+    
+    if not segmentation or not isinstance(segmentation, list):
+        return jsonify({"error": "'segmentation' must be a non-empty list."}), 400
+    
+    try:
+        analysis_result = wrapper(segmentation)
+        
+        return jsonify({
+            "status": "success",
+            "analysis": analysis_result
+        })
+    except Exception as e:
+        return jsonify({"error": f"Analysis error: {str(e)}"}), 500
 
 
 @app.route("/save_dict_to_json/", methods=["POST"])

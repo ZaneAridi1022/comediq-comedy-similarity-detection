@@ -1,39 +1,72 @@
 import requests
 import json
+import os
 
-AUDIO_PATH = "speech_to_text/audio/show3.wav"
-SEGMENT_URL = "http://localhost:5000/segment/"
+ANALYZE_URL = "http://localhost:5000/analyze/"
 
-with open(AUDIO_PATH, "rb") as f:
-    files = {"file": f}
-    print(f"Uploading audio: {AUDIO_PATH}")
-    resp = requests.post(SEGMENT_URL, files=files)
-    print("/segment/ response:", resp.status_code)
+def load_segmentation_data(filename="show3_seg.json"):
+    segmentation_path = os.path.join(os.path.dirname(__file__), "..", "speech_to_text", "segmentation_results", filename)
     
-    if resp.status_code == 200:
-        result = resp.json()
-        print("Success!")
-        print(f"Filename: {result.get('filename')}")
-        print(f"Transcript length: {len(result.get('transcript', ''))} characters")
-        
-        segmentation = result.get('segmentation', [])
-        print(f"Segmentation chunks: {len(segmentation)}")
+    try:
+        with open(segmentation_path, 'r', encoding='utf-8') as f:
+            return json.load(f)
+    except FileNotFoundError:
+        print(f"Segmentation file not found: {segmentation_path}")
+        return None
+    except json.JSONDecodeError:
+        print(f"Invalid JSON in segmentation file: {segmentation_path}")
+        return None
 
-        print("\n" + "="*50)
-        print("COMPLETE SEGMENTATION RESULT:")
-        print("="*50)
-        print(json.dumps(segmentation, indent=2, ensure_ascii=False))
-        print("="*50)
+def test_analyze_api():
+    print("=" * 50)
+    print("Testing /analyze/ API")
+    print("=" * 50)
+    
+    segmentation_data = load_segmentation_data()
+    if not segmentation_data:
+        print("Failed to load segmentation data")
+        return False
+    
+    print(f"Loaded segmentation data with {len(segmentation_data)} chunks")
+    
+    payload = {
+        "segmentation": segmentation_data
+    }
+    
+    try:
+        print("Sending segmentation data for analysis...")
+        resp = requests.post(ANALYZE_URL, json=payload)
         
-        if segmentation:
-            first_chunk = segmentation[0]
-            print(f"\nFirst chunk: {first_chunk.get('chunk', 'N/A')}")
-            print(f"Bits in first chunk: {len(first_chunk.get('bits', []))}")
+        print(f"Status Code: {resp.status_code}")
+        
+        if resp.status_code == 200:
+            result = resp.json()
+            print("Success!")
+            print(f"Analysis length: {len(result.get('analysis', ''))} characters")
+
+            print("\n" + "="*50)
+            print("ANALYSIS RESULT:")
+            print("="*50)
+            print(result.get('analysis', ''))
+            print("="*50)
             
-            if first_chunk.get('bits'):
-                first_bit = first_chunk['bits'][0]
-                print(f"First bit: {first_bit.get('bit', 'N/A')}")
-                print(f"Jokes in first bit: {len(first_bit.get('jokes', []))}")
+            return True
+        else:
+            print(f"Error: {resp.text}")
+            return False
+            
+    except Exception as e:
+        print(f"Exception: {e}")
+        return False
+
+if __name__ == "__main__":
+    print("Starting Analysis API Test...")
+    print("Make sure the Flask server is running on localhost:5000")
+    print()
+    
+    success = test_analyze_api()
+    
+    if success:
+        print("\nAnalysis test completed successfully!")
     else:
-        print("Error:", resp.text)
-        resp.raise_for_status() 
+        print("\nAnalysis test failed!") 

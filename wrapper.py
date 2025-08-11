@@ -20,13 +20,17 @@ model = genai.GenerativeModel('gemini-2.0-flash')
 wrapper_prompt = load_prompt('wrapper_prompt.txt')
 
 
+def wrapper(text: str):
+    full_prompt = wrapper_prompt + "\n\nTranscript:\n" + str(text)
+    response = model.generate_content(full_prompt)
+    response = response.text.strip()
+    # with open(f"reports/{file_name}.txt", 'w', encoding='utf-8') as f:
+    #     f.write(response)
+    return(response)
+
+
 if __name__ == "__main__":
     file_name = "show3"
     transcribe_audio(file_name)
     text = Segmentation(file_name)
-    full_prompt = wrapper_prompt + "\n\nTranscript:\n" + str(text)
-    response = model.generate_content(full_prompt)
-    response = response.text.strip()
-    with open(f"reports/{file_name}.txt", 'w', encoding='utf-8') as f:
-        f.write(response)
-    print(response)
+    print(wrapper(text))

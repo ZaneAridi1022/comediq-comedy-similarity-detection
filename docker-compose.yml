@@ -1,9 +1,17 @@
-version: '3.8'
+version: "3.8"
+
 services:
-  comedy-similarity:
-    build: .
+  comedy-transcription:
+    image: blackcloudkn/comedy-transcription:v1
+    container_name: comedy-transcription
     ports:
       - "5000:5000"
     env_file:
       - .env
-    restart: unless-stopped 
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:5000/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+

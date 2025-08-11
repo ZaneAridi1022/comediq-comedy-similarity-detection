@@ -1,13 +1,11 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Test files
+test_api/
+tests/
+test/
 
-# Virtual environments
-venv/
-env/
-.venv/
+# Documentation
+*.md
+docs/
 
 # Git
 .git/
@@ -20,14 +18,18 @@ Thumbs.db
 # Jupyter
 *.ipynb_checkpoints
 
-# Editor/IDE
-.vscode/
-.idea/
-.promptx/
-test/
-elevenlabs/
+# Temporary files
+*.tmp
+*.temp
+__pycache__/
+*.pyc
+*.pyo
 
-# Data/output (ignore results, transcripts, but keep audio)
+# Audio files
+speech_to_text/audio/*.wav
+speech_to_text/audio/*.mp3
+transcription/audio/*.wav
+transcription/audio/*.mp3
 
 
 # Archives and logs
@@ -40,6 +42,7 @@ elevenlabs/
 *.swp
 *.tmp
 
-# Do NOT ignore .env or audio files
-!.env
-!transcription/audio/ 
+.env
+
+speech_to_text/results/
+speech_to_text/segmentation_results/
