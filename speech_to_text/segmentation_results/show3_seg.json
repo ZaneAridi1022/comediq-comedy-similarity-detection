@@ -1,31 +1,31 @@
 [
   {
-    "chunk": "Therapy and Small Town Problems",
+    "chunk": "Therapy and Hometown Problems",
     "bits": [
       {
-        "bit": "Therapy and Relationships",
+        "bit": "Therapy and relationships",
         "jokes": [
           {
-            "setup": "I had a girl this week tell me I need therapy. It was never a good sign.",
+            "setup": "I had a girl this week tell me I need therapy.",
             "punchline": "I was like, baby, one thing at a time. I just gave you a yeast infection. Let's slow our roll down here.",
             "start_time": 18.37,
             "end_time": 28.0
           },
           {
-            "setup": "You know I can't take care of my mind until I can't take care of my body first.",
-            "punchline": "",
+            "setup": "You know I can't take care of my mind",
+            "punchline": "until I can't take care of my body first.",
             "start_time": 28.3,
             "end_time": 31.22
           }
         ]
       },
       {
-        "bit": "Small Town Heroin Problem",
+        "bit": "Heroin problem in hometown",
         "jokes": [
           {
-            "setup": "I'm from a small town. The heroin problems got pretty out of control. There's this beautiful walking path in my hometown, it follows this nice, beautiful stream.",
+            "setup": "There's this beautiful walking path in my hometown. It follows this nice, beautiful stream.",
             "punchline": "But the whole walking path is just covered with heroin needles.",
-            "start_time": 40.79,
+            "start_time": 45.3,
             "end_time": 52.64
           },
           {
@@ -42,19 +42,13 @@
           },
           {
             "setup": "But the problem is that the way Narcan works, as soon as you inject someone with Narcan...",
-            "punchline": "that completely kills their high.",
+            "punchline": "that completely kills their high. Which is why I will never inject someone with Narcan.",
             "start_time": 82.74,
-            "end_time": 88.3
+            "end_time": 92.14
           },
           {
-            "setup": "Which is why I will never inject someone with Narcan. It's like, you know how drug addicts are like violent, unpredictable?",
-            "punchline": "Yeah, I'm not gonna steal that guy's high from him.",
-            "start_time": 89.22,
-            "end_time": 97.25
-          },
-          {
-            "setup": "So in the vending machine, you do have Narcan,",
-            "punchline": "but then you'll also have pepper spray. You know, you need to protect yourself so that way you can inject that motherfucker with Narcan. Pepper spraying, you have Narcan, then you have Narcan't.",
+            "setup": "So in the vending machine, you do have Narcan, but then you'll also have pepper spray. You know, you need to protect yourself so that way you can inject that motherfucker with Narcan.",
+            "punchline": "Pepper spraying, you have Narcan, then you have Narcan't.",
             "start_time": 99.53,
             "end_time": 108.72
           }
@@ -63,39 +57,28 @@
     ]
   },
   {
-    "chunk": "Fishing Jobs and Stereotypes",
+    "chunk": "Alaskan Fishing Life",
     "bits": [
       {
         "bit": "Commercial Salmon Fishing in Alaska",
         "jokes": [
           {
-            "setup": "Before living in New York City, I was a commercial salmon fisherman in Alaska.",
-            "punchline": "The whole job is just murdering animals. Anything to make your dad proud, you know?",
+            "setup": "Before living in New York City, I was a commercial salmon fisherman in Alaska. The whole job is just murdering animals.",
+            "punchline": "Anything to make your dad proud, you know?",
             "start_time": 116.35,
             "end_time": 128.54
           },
           {
-            "setup": "You make your money based off how many fish you kill. We killed 350,000 pounds of fish last year, all right?",
+            "setup": "We killed 350,000 pounds of fish last year, all right?",
             "punchline": "Like a jarring amount of fish, which is fine with fish. No one seems to care because it's fish. They're just happy to have salmon for $20 a pound in the supermarket.",
-            "start_time": 130.12,
+            "start_time": 135.03,
             "end_time": 146.12
           },
           {
-            "setup": "You can never do that with any other animal.",
-            "punchline": "You can never roll up to where the buffalo roam wild with a machine gun. Be like, alright guys, remember they're just dollar bills, boys. Just put them down. No, you'd have PETA activists throwing bricks through your living room window.",
+            "setup": "You can never do that with any other animal. You can never roll up to where the buffalo roam wild with a machine gun. Be like, alright guys, remember they're just dollar bills, boys. Just put them down.",
+            "punchline": "No, you'd have PETA activists throwing bricks through your living room window.",
             "start_time": 146.32,
             "end_time": 160.68
-          }
-        ]
-      },
-      {
-        "bit": "Boatyard Stereotypes",
-        "jokes": [
-          {
-            "setup": "When you're in Alaska as a fisherman, you spend most of your time in the boatyard. The boatyard is the scariest place I've ever been. It's the closest thing to prison.",
-            "punchline": "It's got all the classic stereotypes of prison. It's got past convicts. It's got some present convicts somehow. It's got some future convicts.",
-            "start_time": 161.9,
-            "end_time": 177.74
           },
           {
             "setup": "The shower line is really indicative of how much of it is prison.",
@@ -106,103 +89,73 @@
         ]
       },
       {
-        "bit": "Weird Fisherman Encounters",
+        "bit": "Unsavory characters in the boatyard",
         "jokes": [
           {
             "setup": "I had this one guy roll up to me at this burn barrel, and he goes, this here reminds me of one of them smut pots.",
-            "punchline": "I hope I never find out what a smut pot is.",
-            "start_time": 195.02,
-            "end_time": 208.48
+            "punchline": "A smut pot sounds like the first job for like the gas chambers of Auschwitz, you know?",
+            "start_time": 198.67,
+            "end_time": 213.99
           },
           {
-            "setup": "A smut pot sounds like the first job for like the gas chambers of Auschwitz, you know? He's like, you know what they called the gas chambers in Oshawa's before they called it gas chambers?",
+            "setup": "He's like, you know what they called the gas chambers in Oshawa's before they called it gas chambers?",
             "punchline": "That was a smut pile.",
-            "start_time": 209.93,
+            "start_time": 216.12,
             "end_time": 222.07
           }
         ]
       },
       {
-        "bit": "Homophobic Fisherman",
+        "bit": "Fishermen are dumb",
         "jokes": [
           {
-            "setup": "I had this one fisherman friend, and he was just kind of homophobic. So I'd fuck with him a little bit, and I'd be like, Kyle, like, how much money would it take for you to suck a dick?",
+            "setup": "I had this one fisherman friend, and he was just kind of homophobic. So I'd fuck with him a little bit, and I'd be like, I'd say, Kyle, like, how much money would it take for you to suck a dick?",
             "punchline": "And he's like, bro, I would even consider it for less than $150,000. $150,000, that's the gayest answer of all time.",
-            "start_time": 229.3,
+            "start_time": 230.24,
             "end_time": 247.36
-          },
-          {
-            "setup": "What, are you afraid you're gonna suck one dick then just get addicted to sucking cock?",
-            "punchline": "If you're that great, man, it's too far. You've gone too far.",
-            "start_time": 248.1,
-            "end_time": 254.53
-          },
-          {
-            "setup": "To be fair, I think my number's too low.",
-            "punchline": "I think $75 is too low. I think I need to work on my own self-worth a little bit.",
-            "start_time": 255.31,
-            "end_time": 260.32
           }
         ]
       }
     ]
   },
   {
-    "chunk": "Small Town Dating App Mishaps",
+    "chunk": "Dating App Struggles",
     "bits": [
       {
-        "bit": "Small Town Dating Apps",
+        "bit": "Small town dating apps",
         "jokes": [
           {
-            "setup": "When I moved to New York City, the apps, dude, they fucked me up. In a small town, I'm just not used to people. In a small town, you have two things on the apps. You have bots and you have felons.",
-            "punchline": "And the bots are the better end of the deal. The bots have teeth. Teeth fucking rule, dude.",
-            "start_time": 262.86,
-            "end_time": 279.63
+            "setup": "In a small town, you have two things on the apps. You have bots.",
+            "punchline": "and you have felons. And the bots are the better end of the deal. The bots have teeth. Teeth fucking rule, dude.",
+            "start_time": 271.13,
+            "end_time": 279.85
           },
           {
-            "setup": "Here's what it's like swiping a small town. You'll swipe four times and then you'll run out of people. And then Tinder becomes so cool.",
-            "punchline": "Tinder will hit you with a notification that says, hey man, are you ready to go global?",
-            "start_time": 282.81,
-            "end_time": 293.87
-          },
-          {
-            "setup": "",
-            "punchline": "It's like, wow, that is so devastating.",
-            "start_time": 295.19,
+            "setup": "You'll swipe four times and then you'll run out of people.",
+            "punchline": "And then Tinder becomes so cool. Tinder will hit you with a notification that says, hey man, are you ready to go global? It's like, wow, that is so devastating.",
+            "start_time": 284.75,
             "end_time": 297.67
           }
         ]
       },
       {
-        "bit": "Dating App Mishaps - The Scooter Incident",
+        "bit": "Dating App Mishaps",
         "jokes": [
           {
-            "setup": "I matched with a paraplegic girl this year, but I didn't realize she was paraplegic. I just saw this picture of this cute girl on a scooter exiting a van, and I'm dumb, so I was like, a scooter in every photo? This girl's hilarious. This girl's a real hoot.",
-            "punchline": "So I messaged her, and I said, ha ha, no way. I fucking love scooters. And she was like, aha, OK. But still, she's like, I'm dumb. It didn't click for me. So I said, is that your daily driver, LOL? And she was like, yes, every day since the accident.",
+            "setup": "I matched with a paraplegic girl this year. I just saw this picture of this cute girl on a scooter exiting a van. I was like, a scooter in every photo? This girl's hilarious. So I messaged her, and I said, I fucking love scooters. So I said, is that your daily driver, LOL?",
+            "punchline": "And she was like, yes, every day since the accident. Yeah, I didn't get a date.",
             "start_time": 301.92,
-            "end_time": 333.33
-          },
-          {
-            "setup": "Yeah, I didn't get a date.",
-            "punchline": "I got screwed.",
-            "start_time": 333.95,
-            "end_time": 337.08
+            "end_time": 334.86
           }
         ]
       },
       {
-        "bit": "Dating App Mishaps - Bold Women",
+        "bit": "Bold Women on Dating Apps",
         "jokes": [
           {
-            "setup": "The women in this town, they are bold on the apps. I matched with this one girl, and her bio said, looking for a guy to split a bottle of wine with...",
-            "punchline": "...and eat me out.",
-            "start_time": 337.28,
-            "end_time": 344.57
-          },
-          {
-            "setup": "I was like, I could never pull that off. Imagine if that was my bio. Imagine if I tried that.",
+            "setup": "The women in this town, they are bold on the apps. I matched with this one girl, and her bio said, looking for a guy to split a bottle of wine with and eat me out. I was like, I could never pull that off. Imagine if that was my bio. Imagine if I tried that.",
             "punchline": "It's like, hey, if you broads want to split a 30 rack and eat my ass, what do you say?",
-            "start_time": 345.47,
+            "start_time": 337.28,
             "end_time": 354.05
           }
         ]

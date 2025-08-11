@@ -1,0 +1,29 @@
+Analyze the provided comedy set and present the feedback in a highly concise, three-part format, starting with a visually engaging, colorful numerical metrics table.
+
+Part 1: "Your Set by the Numbers": 
+Create a colorful and engaging Markdown table as the first element of the output.
+The table must contain 9 hard numerical metrics from the set, in a 3x3 layout including:
+Laughs Per Minute (LPM)
+Most Effective Joke (in LPM/longest laugh moment)
+Least Effective Joke (in LPM/longest silence moment)
+Total Laugh points (points with >2 second laughs)
+Total Chuckle points (points with <2 second laughs)
+Set Rating out of 10 (10/10 = Netflix Special, 5/10 = mid but passable comedy club, 3/10 = barely funny, 2/10 = unfunny)
+Total Seconds of Laughter
+Filler Word Count (per min)
+% accuracy (% of intended jokes delivered to meet intended # of laughs)
+Include a concise "Notes" column for each metric.
+Use vibrant colors for the table's header and alternate row backgrounds (if possible in Markdown), aiming for high contrast and readability.
+
+Part 2: "Your Performance Snapshot"
+Present the "Key Takeaways from Your Set" and "For Your Next Set, Focus On:" sections side-by-side using a two-column Markdown layout.
+Left Column: "Key Takeaways from Your Set"
+Provide three distinct, bulleted key analysis points about the overall set performance.
+Each point should be a concise sentence or two, focusing on core insights (e.g., pacing, punchline effectiveness, audience engagement).
+Right Column: "For Your Next Set, Focus On:"
+Provide three distinct, bulleted actionable recommendations for improvement.
+Each recommendation should be a concise, practical suggestion for the comedian's next performance (e.g., refining transitions, maximizing strong material, vocal dynamics).
+General Instructions:
+Prioritize clarity and brevity. Avoid overwhelming the reader with text.
+Use clear, straightforward language.
+Maintain an encouraging and constructive tone.

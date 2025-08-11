@@ -1,0 +1,23 @@
+Here's an analysis of the provided comedy set, broken down into numerical metrics, key takeaways, and actionable recommendations:
+
+**Part 1: Your Set by the Numbers**
+
+| Metric                       | Value | Notes                                                       |
+| ---------------------------- | ----- | ----------------------------------------------------------- |
+| **Laughs Per Minute (LPM)**   | 0.87  | Decent, could be higher. Target 1.5+ for stronger sets.     |
+| **Most Effective Joke**     | 2.2 LPM (9.3s) "Heroin needles/Candyland" | Solid punchline; dark humor landing well.              |
+| **Least Effective Joke**     | 0 LPM (3.42s)  "You know I can't take care of my mind"  | Tag wasn't strong enough. |
+| **Total Laugh Points**       | 30   | Sum of laughs > 2 seconds. Indicates strong material.     |
+| **Total Chuckle Points**     | 8  | Sum of laughs < 2 seconds. Indicates less strong material.  |
+| **Set Rating (out of 10)**    | 6/10  | Passable comedy club set. Needs polish for higher ratings. |
+| **Total Seconds of Laughter** | 38  | Actual time audience spent laughing.                        |
+| **Filler Word Count (per min)** | 0.17 | Relatively low, indicates good pacing and confidence.     |
+| **% Accuracy** | 69% | Measure of delivered jokes vs. audience engagement. (11/16 Jokes) |
+
+**Part 2: Your Performance Snapshot**
+
+| **Key Takeaways from Your Set**                               | **For Your Next Set, Focus On:**                               |
+| :---------------------------------------------------------- | :------------------------------------------------------------ |
+| * Dark humor resonates well with the audience, especially when grounded in personal anecdotes. | * Capitalize on your strengths. Write more jokes in the style of the Candyland/heroin needle bit. |
+| * The set has a conversational tone, which can be engaging, but needs stronger punchlines to maximize impact. | * Refine the tags and add-ons. The “you know I can't take care of my mind” setup can have a stronger payoff. |
+| * The Alaskan fishing material is unique and has potential.  Consider leaning into the absurdity of that experience. | * Focus on maximizing the Alaska fishing bits. Consider dedicating more time to this unique experience to resonate more with the audience. |

@@ -1,0 +1,22 @@
+Here's the analysis of your comedy set, broken down into the requested format.
+
+**Part 1: Your Set by the Numbers**
+
+| Metric                       | Value  | Notes                                                                    |
+| ----------------------------- | ----- | ------------------------------------------------------------------------ |
+| **Laughs Per Minute (LPM)** | 0.78 | Decent, room for improvement. (Total set time = ~10 min)                      |
+| **Most Effective Joke** | 1.56 (LPM)/16.74s  | "Aladdin" joke, audience laughs a lot |
+| **Least Effective Joke**       | 0 (LPM)/2s  | "I'm doing push-ups. I can't get an LB. It sucks, dude."                          |
+| **Total Laugh points** | 14 | How many times an audience member laughed for more than 2 sec |
+| **Total Chuckle points**   | 7     | Moments that got an audible chuckle but no loud laughs.                              |
+| **Set Rating out of 10**      | 5.5  | Passable comedy club, material exists, but a lot of refining needed.                          |
+| **Total Seconds of Laughter**  | 47     | The total time people laughed during the performance.                                    |
+| **Filler Word Count (per min)**| 3.4 | Some filler words can be eliminated for a tighter delivery.   |
+| **% Accuracy** | 76% | Estimate of how many jokes land vs expected                                   |
+**Part 2: Your Performance Snapshot**
+
+| **Key Takeaways from Your Set**                                                                 | **For Your Next Set, Focus On:**                                                                 |
+| :-------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------- |
+| *   The "Aladdin's Sex Life" bit was by far your strongest, demonstrating great comedic timing.    | *   Prioritize refining and expanding your strongest material, like the "Aladdin" jokes.              |
+| *   Some jokes did not land as intended.                                 | *   Experiment with different delivery styles for weaker jokes, or cut them entirely.               |
+| *   The conversational tone and delivery can be honed for increased impact.                       | *   Reduce filler words to improve pacing and overall confidence in your delivery.                  |

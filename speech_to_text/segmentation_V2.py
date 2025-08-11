@@ -2,7 +2,7 @@ import json
 import os
 from typing import List, Dict, Any
 import google.generativeai as genai
-from split import process_transcript_for_llm
+from .split import process_transcript_for_llm
 from dotenv import load_dotenv
 
 class SegmentationV2:
@@ -206,7 +206,7 @@ class SegmentationV2:
         with open(output_path, 'w', encoding='utf-8') as f:
             json.dump(results, f, ensure_ascii=False, indent=2)
         
-        print(f"Results saved to: {output_path}")
+        print(f"Results saved")
 
 
 def Segmentation(filename: str):
@@ -216,7 +216,7 @@ def Segmentation(filename: str):
     # Process show3
     print(f"Start processing {filename}...")
     bits_results = processor.process_transcript(filename)
-    print(bits_results)
+    # print(bits_results)
     
     # Save bits results
     # processor.save_results(bits_results, filename)  # Remove bits result saving
@@ -243,6 +243,7 @@ def Segmentation(filename: str):
     
     # Save final results to segmentation_results
     processor.save_results(integrated_result, filename)
+    return integrated_result
 
 
 if __name__ == "__main__":

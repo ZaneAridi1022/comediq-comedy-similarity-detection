@@ -1,43 +1,60 @@
 [
   {
-    "chunk": "Relating Being Single to Extreme Loneliness",
+    "chunk": "Insecurity & Isolation",
     "bits": [
       {
-        "bit": "Relating Being Skinny to Being Single",
+        "bit": "Self-deprecating humor about being skinny",
         "jokes": [
           {
-            "setup": "I'm 120 pounds. I'm single.",
-            "punchline": "It's related, I think.",
-            "start_time": 30.2,
-            "end_time": 37.08
+            "setup": "I'm 120 pounds. It's not sexy when you're a girl's goal weight, unfortunately.",
+            "punchline": "Women are looking at me with envy. They look at me like, look at this guy rocking my body with no titties.",
+            "start_time": 30.19,
+            "end_time": 51.54
           },
           {
-            "setup": "It's not sexy when you're a girl's goal weight, unfortunately. Women are looking at me with envy.",
-            "punchline": "They look at me like, look at this guy rocking my body with no titties. Just jealous.",
-            "start_time": 39.49,
-            "end_time": 53.94
-          },
-          {
-            "setup": "If I'm on a date with a girl and we're about to get jumped...",
-            "punchline": "I'd be like, dude, she's got a purse.",
-            "start_time": 59.39,
-            "end_time": 70.79
+            "setup": "I'm doing push-ups. I can't get an LB.",
+            "punchline": "It sucks, dude.",
+            "start_time": 55.71,
+            "end_time": 58.43
           }
         ]
       },
       {
-        "bit": "Extreme Loneliness",
+        "bit": "Self-deprecating humor about being weak",
         "jokes": [
           {
-            "setup": "I'm so lonely that sometimes I get a text and I don't look at it...",
-            "punchline": "because I want to keep having a text. I'm like, wow, I'm going to go make a sandwich now. I got that text to look forward to.",
-            "start_time": 92.72,
+            "setup": "If I'm on a date with a girl and, like, we're about to get jumped, we're getting jumped. I would make it worse. I would say something dumb. The guy would be like, dude, give me your wallet.",
+            "punchline": "I'd be like, dude, she's got a purse.",
+            "start_time": 58.45,
+            "end_time": 70.79
+          },
+          {
+            "setup": "Let's kill her. I don't give a fuck. Let's draw on her face, dude. Let's get a beer.",
+            "punchline": "We're boys.",
+            "start_time": 74.08,
+            "end_time": 78.48
+          }
+        ]
+      },
+      {
+        "bit": "Humor about loneliness and texting",
+        "jokes": [
+          {
+            "setup": "I'm so lonely that sometimes I get a text and I don't look at it because I want to keep having a text.",
+            "punchline": "I'm like, wow, I'm going to go make a sandwich now. I got that text to look forward to.",
+            "start_time": 92.7,
             "end_time": 104.09
           },
           {
-            "setup": "I start slicing tomatoes in my house. I'm like, dude, who's it going to be? Then I look at my phone.",
-            "punchline": "It's like Chase Bank or something. It's just Chase texting me. I'm broke. I'm like, oh, god damn it, dude. Why did I buy all these tomatoes then? I thought I'd be talking to somebody, so I bought a bunch of tomatoes.",
+            "setup": "I start slicing tomatoes in my house. I'm like, dude, who's it going to be? I'm getting hype. Then I look at my phone.",
+            "punchline": "It's like Chase Bank or something. It's not even a cool text. It's just Chase texting me.",
             "start_time": 104.89,
+            "end_time": 116.42
+          },
+          {
+            "setup": "It's just Chase texting me. I'm broke. I'm like, oh, god damn it, dude.",
+            "punchline": "Why did I buy all these fucking tomatoes then? I thought I'd be talking to somebody, so I bought a bunch of tomatoes.",
+            "start_time": 116.44,
             "end_time": 126.3
           }
         ]
@@ -45,68 +62,33 @@
     ]
   },
   {
-    "chunk": "Hipster and Performance Anxiety",
+    "chunk": "Anxiety & Flights",
     "bits": [
       {
-        "bit": "Hipster Anxiety",
+        "bit": "Anxiety humor - it was cooler when it was less common",
         "jokes": [
           {
-            "setup": "A lot of people have anxiety nowadays. It's kind of lame. I used to have it...",
-            "punchline": "back when nobody had it. Back when it was cool.",
-            "start_time": 134.84,
-            "end_time": 140.88
+            "setup": "I have a lot of anxiety, guys. A lot of people have anxiety nowadays. It's kind of lame.",
+            "punchline": "I used to have it back when nobody had it. Back when it was cool.",
+            "start_time": 129.31,
+            "end_time": 140.89
           }
         ]
       },
       {
-        "bit": "Phobia of Flying as a Flight Attendant",
+        "bit": "Flying anxiety - becoming a flight attendant",
         "jokes": [
           {
-            "setup": "My friend told me I should be a flight attendant to conquer my phobia of flying.",
-            "punchline": "Because I am afraid of flying, I think at least for the first week, I'd be like the shittiest flight attendant, you know what I mean? Like, I'd be up there like shitting my pants, like, can I get a water? Like, no, you can't get a water, leave me alone.",
+            "setup": "My friend told me I should be a flight attendant to conquer my phobia of flying. I don't think that's a good idea. Because I am afraid of flying, I think at least for the first week, I'd be the shittiest flight attendant.",
+            "punchline": "I'd be up there shitting my pants.",
             "start_time": 165.41,
-            "end_time": 184.7
+            "end_time": 182.14
           },
           {
-            "setup": "They're like, I need blankets. I need all the blankets.",
-            "punchline": "Get out of my face. Are there parachutes? Yeah, for me.",
+            "setup": "They're like, I need blankets. I need all the blankets. Get out of my face.",
+            "punchline": "Are there parachutes? Yeah, for me.",
             "start_time": 185.89,
-            "end_time": 193.5
-          }
-        ]
-      },
-      {
-        "bit": "Insecurity About Not Getting the Role of Aladdin",
-        "jokes": [
-          {
-            "setup": "I wanted to play Aladdin. I thought that would be my role, dude. Then they got another guy to play Aladdin. A different dude. A fucking asshole, if you ask me. muscular guy, perfect teeth. He's supposed to be a homeless kid.",
-            "punchline": "I mean, 120 pounds. I don't know, the dad. I'm a lad, you guys. I'm basically doing what they made him up to be.",
-            "start_time": 204.19,
-            "end_time": 230.68
-          },
-          {
-            "setup": "He's got all these girls that want to fuck him, and he doesn't fuck anybody. He steals the bread, and he's running from the cops, and he's sexy. Everybody wants to hang with him.",
-            "punchline": "Like, all the girls, like, getting into trouble a little early today, aren't we, Aladdin? He's like, yeah, you know, you wanna fuck me? Like, basically, he's, like, getting asked to get fucked, but he doesn't fuck anybody.",
-            "start_time": 236.71,
-            "end_time": 263.99
-          },
-          {
-            "setup": "And you'd think he would have done it just to get into the couch of somebody. Just to get out of the streets for a night.",
-            "punchline": "Dude, there's that girl. Remember that girl? The big girl. You don't forget this girl. She's like, dude, I think he's rather tasty. I mean, she's basically coming for him.",
-            "start_time": 266.3,
-            "end_time": 283.12
-          },
-          {
-            "setup": "She's a big girl. She holds him. She wants to take him into the house. He doesn't do it. And you want to know why?",
-            "punchline": "Because he's stealing bread.",
-            "start_time": 285.56,
-            "end_time": 292.97
-          },
-          {
-            "setup": "I'm looking at this movie like, bro, Aladdin...",
-            "punchline": "she wants to fuck you.",
-            "start_time": 294.63,
-            "end_time": 299.05
+            "end_time": 191.98
           }
         ]
       }
@@ -116,13 +98,54 @@
     "chunk": "Aladdin's Sex Life",
     "bits": [
       {
+        "bit": "Aladdin - casting choices and character analysis",
+        "jokes": [
+          {
+            "setup": "I wanted to play Aladdin. I thought that would be my role, dude. Then they got another guy to play Aladdin. A different dude. A fucking asshole, if you ask me. muscular guy, perfect teeth. He's supposed to be a homeless kid.",
+            "punchline": "I mean, 120 pounds. I don't know, the dad.",
+            "start_time": 204.19,
+            "end_time": 224.38
+          },
+          {
+            "setup": "He's got all these girls that want to fuck him, and he doesn't fuck anybody.",
+            "punchline": "You'd think he would have done it just to get into the couch of somebody. Just to get out of the streets for a night.",
+            "start_time": 236.72,
+            "end_time": 272.31
+          },
+          {
+            "setup": "Remember that girl? She's like, dude, I think he's rather tasty. I mean, she's basically coming for him. She's a big girl. She holds him. She wants to take him into the house. And you want to know why he doesn't do it?",
+            "punchline": "Because he's stealing bread.",
+            "start_time": 274.21,
+            "end_time": 292.97
+          },
+          {
+            "setup": "I'm looking at this movie like, bro, Aladdin,",
+            "punchline": "she wants to fuck you.",
+            "start_time": 294.63,
+            "end_time": 299.05
+          }
+        ]
+      },
+      {
         "bit": "Aladdin's Missed Opportunity",
         "jokes": [
           {
-            "setup": "Why don't you just go, give the bread back to the police, being a good boy, go lick this girl's pussy. She's kind of chubby, maybe she'll make you a sandwich.",
-            "punchline": "I mean, think outside the box here, Aladdin. You're going home alone to a monkey tonight. What are you living for? There's an evil wizard who's trying to kill you. Maybe fuck this girl, Find some shelter in her pussy.",
+            "setup": "Why don't you just go, give the bread back to the police, being a good boy,",
+            "punchline": "go lick this girl's pussy. She's kind of chubby, maybe she'll make you a sandwich.",
             "start_time": 305.2,
-            "end_time": 332.24
+            "end_time": 314.17
+          },
+          {
+            "setup": "I mean, think outside the box here, Aladdin.",
+            "punchline": "You're going home alone to a monkey tonight. What are you living for?",
+            "start_time": 315.51,
+            "end_time": 322.68
+          },
+          {
+            "setup": "There's an evil wizard who's trying to kill you.",
+            "punchline": "Maybe fuck this girl, you know what I mean? Find some shelter in her pussy.",
+            "start_time": 324.02,
+            "end_time": 332.29
           }
         ]
       }
@@ -132,30 +155,66 @@
     "chunk": "Santa and Jewish Exclusion",
     "bits": [
       {
-        "bit": "Santa's Discrimination Against Jews",
+        "bit": "Jewish Santa",
         "jokes": [
           {
-            "setup": "It's fucked up that Santa hasn't come to the Jews. You know, he still hasn't come after all these years. We're looking at 2025. You'd think they would have changed the rules. He doesn't come to the Jews. It's kind of fucked up.",
-            "punchline": "Because when you're a kid, you learn about Santa the same way everyone learns about Santa. An adult tells you about Santa, and then you're excited. Then one day you learn he's not real after. But you still have that moment. But for Jews, it's not the same. I learned about Santa also. You guys, I was a kid, I was like, oh, I'm excited about Santa. Then my mom says, he doesn't come to us because we're Jewish.",
+            "setup": "I think it's fucked up that Santa hasn't come to the Jews. You know, he still hasn't come after all these years.",
+            "punchline": "We're looking at 2025. You'd think they would have changed the rules.",
             "start_time": 338.47,
-            "end_time": 379.59
+            "end_time": 354.16
           },
           {
-            "setup": "I'm like, dude, just say he's not real, then. Why do I have to believe in him and he's not gonna come to me?",
+            "setup": "Because when you're a kid, you learn about Santa the same way everyone learns about Santa. An adult tells you about Santa, and then you're excited. Then one day you learn he's not real after. But for Jews, it's not the same.",
+            "punchline": "Then my mom says, he doesn't come to us because we're Jewish. I'm like, dude, just say he's not real, then.",
+            "start_time": 357.0,
+            "end_time": 384.18
+          },
+          {
+            "setup": "Why do I have to believe in him and he's not gonna come to me?",
             "punchline": "Just say he doesn't come to anybody and he's a figment of our imagination as a culture. I mean, don't leave me hanging here, dude.",
-            "start_time": 382.0,
+            "start_time": 387.3,
             "end_time": 399.94
           },
           {
-            "setup": "Because Santa is not real, can't he just come to Jews? Like, who says he doesn't come to Jews? He's not real!",
-            "punchline": "He could come if everyone just said so, but somebody out there is in charge of the rules and they're like, nope, nope, no, man. Leaving that for the Christians only. It's kind of fucked up, dude. Give me a fucking Santa. Why can't I have a guy? Give me a Jewish Santa. Give me a different dude. He's a whole different guy. He's got a big black beard. He's got the curls. He's got like a big sack of cash. He doesn't say, ho, ho, ho. He goes, oi, oi, oi.",
+            "setup": "Because Santa is not real, can't he just come to Jews?",
+            "punchline": "Like, who says he doesn't come to Jews? He's not real!",
             "start_time": 409.98,
-            "end_time": 462.73
+            "end_time": 425.0
           },
           {
-            "setup": "Santa doesn't really need elves. He's not real.",
-            "punchline": "Like, in our minds, he can go everywhere in one night, but what, he can't make toys? The limitation of his magic is his ability to do hardware, I guess. You want to know why he needs elves? Because the government's like, let's just keep slavery in the subconscious, just in case we may need to use this again one day.",
+            "setup": "Like, he could come if everyone just said so, but somebody out there is in charge of the rules and they're like, nope, nope, no, man.",
+            "punchline": "Leaving that for the Christians only. It's kind of fucked up, dude. I mean, seriously. Give me a fucking Santa. Why can't I have a guy? Give me a Jewish Santa. Give me a different dude. He's a whole different guy. He's got a big black beard. He's got the curls.",
+            "start_time": 425.34,
+            "end_time": 451.54
+          },
+          {
+            "setup": "He's got like a big sack of cash. Hit him, say, ho, ho, ho.",
+            "punchline": "He goes, oi, oi, oi, oi.",
+            "start_time": 454.0,
+            "end_time": 462.71
+          },
+          {
+            "setup": "know he rides 12 camels maybe he like lives in the middle east pole and he's got he's got a little group of egyptian midgets that make the toys",
+            "punchline": "if you think about it santa as he stands is equally up to what i just said if you",
+            "start_time": 463.37,
+            "end_time": 488.82
+          },
+          {
+            "setup": "I mean, he doesn't really need elves. He doesn't need help.",
+            "punchline": "He's not real.",
             "start_time": 488.92,
+            "end_time": 496.73
+          },
+          {
+            "setup": "Like, in our minds, he can go everywhere in one night, but what, he can't make toys?",
+            "punchline": "The limitation of his magic is his ability to do hardware, I guess.",
+            "start_time": 499.25,
+            "end_time": 508.62
+          },
+          {
+            "setup": "You want to know why he needs elves?",
+            "punchline": "Because the government's like, let's just keep slavery in the subconscious, just in case we may need to use this again one day.",
+            "start_time": 509.86,
             "end_time": 518.86
           }
         ]
@@ -166,19 +225,42 @@
     "chunk": "Inconvenient Accessibility",
     "bits": [
       {
-        "bit": "Braille on Fire Extinguishers and Vending Machines",
+        "bit": "Braille on a Fire Extinguisher",
         "jokes": [
           {
-            "setup": "I was at this restaurant the other day. I saw they had a fire extinguisher with a glass case. There's Braille, though, I noticed, on the case. For blind people, I'm kind of looking at that like, dude, if there's a fire, the last guy that I would want to go near an extinguisher would be a guy that can't see.",
-            "punchline": "I was looking at that like, dude, I can't read braille. I was like, that thing should say, dude, in case of a fire, find a guy that can see. It should say, if you could read this, run. Get out of here. They all saw the fire coming and they didn't tell you about it. Fuck them. Like, fuck these guys that can see and left you with a fire.",
-            "start_time": 536.32,
-            "end_time": 585.0
+            "setup": "I saw they had a fire extinguisher with a glass case. There's Braille on the case. For blind people,",
+            "punchline": "I'm looking at that like, dude, if there's a fire, the last guy that I would want to go near an extinguisher would be a guy that can't see.",
+            "start_time": 540.21,
+            "end_time": 561.61
           },
           {
-            "setup": "There's buttons on vending machines. They have Braille. There's no button that tells you the candy. So it really doesn't make any sense that the blind people have this information.",
-            "punchline": "Like, they hit, like, A9. They go, oh, my God, please be a Snickers. I just spent like $40. How much fucking Big League Chew is in this thing, dude? I don't even know what baseball is. I'm blind.",
+            "setup": "I was looking at that like, dude, I can't read Braille.",
+            "punchline": "I was like, that thing should say, dude, in case of a fire, find a guy that can see. It should say, if you could read this, run. Get out of here.",
+            "start_time": 563.82,
+            "end_time": 576.25
+          },
+          {
+            "setup": "They all saw the fire coming and they didn't tell you about it.",
+            "punchline": "Fuck them. Like, fuck these guys that can see and left you with a fire.",
+            "start_time": 577.17,
+            "end_time": 585.0
+          }
+        ]
+      },
+      {
+        "bit": "Braille on Vending Machines",
+        "jokes": [
+          {
+            "setup": "There's buttons on vending machines. They have Braille.",
+            "punchline": "There's no button that tells you the candy. So it really doesn't make any sense that the blind people have this information.",
             "start_time": 586.45,
-            "end_time": 616.77
+            "end_time": 602.39
+          },
+          {
+            "setup": "Like, they hit, like, A9.",
+            "punchline": "They go, oh, my God, please be a Snickers. I just spent like $40. How much fucking Big League Chew is in this thing, dude? I don't even know what baseball is. I'm blind.",
+            "start_time": 602.47,
+            "end_time": 614.17
           }
         ]
       }
